@@ -101,6 +101,19 @@
 | [hk_portrait.webp](story/hk_portrait.webp) | 花のにおいをかぐヘレン・ケラーの写真 | アメリカ議会図書館（使用の 制限は 知られて いない）https://www.loc.gov/item/2009633161/ |
 | [hk_pump.webp](story/hk_pump.webp) | 水をくむポンプの写真 | アメリカ議会図書館・キャロル・ハイスミス撮影（使用の 制限は 知られて いない）https://www.loc.gov/item/2010640771/ |
 | [hk_teacher.webp](story/hk_teacher.webp) | ヘレンとサリバン先生の写真 | アメリカ議会図書館（使用の 制限は 知られて いない）https://www.loc.gov/item/2002706661/ |
+| [mk_mujina.webp](story/mk_mujina.webp) | ムジナモの写真 | Jan Wieneke 撮影（CC BY-SA 3.0）https://commons.wikimedia.org/wiki/File:AldrovandaVesiculosaHabit.jpg |
+| [mk_portrait.webp](story/mk_portrait.webp) | 牧野富太郎の写真 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Makino_Tomitaro.jpg |
+| [mn_duria.webp](story/mn_duria.webp) | 大むかしの海の絵「ドゥリア・アンティクイオル」 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Duria_Antiquior.jpg |
+| [mn_house.webp](story/mn_house.webp) | メアリーの家と店のスケッチ | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Mary_Anning's_house_and_shop_in_Lyme_Regis,_drawn_in_1842.JPG |
+| [mn_letter.webp](story/mn_letter.webp) | プレシオサウルスの絵がかかれたメアリーの手紙 | Wellcome Collection（CC BY 4.0）https://wellcomecollection.org/images?query=L0022370 |
+| [mn_portrait.webp](story/mn_portrait.webp) | ハンマーとかごを持つメアリー・アニングの絵 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Mary_Anning_by_B._J._Donne.jpg |
+| [mn_skull.webp](story/mn_skull.webp) | イクチオサウルスの頭の骨の図 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:AnningIchthyosaurSkull.jpg |
+| [mr_cacao.webp](story/mr_cacao.webp) | カカオの実と毛虫とガの図 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/images?query=L0035345 |
+| [mr_jasmine.webp](story/mr_jasmine.webp) | ジャスミンとガとヘビの図 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/images?query=L0035341 |
+| [mr_portrait.webp](story/mr_portrait.webp) | メーリアンの肖像の版画 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/pqe2u88s |
+| [mr_silk.webp](story/mr_silk.webp) | クワの枝とかいこの図 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Merian_-_Der_Raupen_wunderbare_Verwandelung_und_sonderbare_Blumennahrung_-_Abb_1.jpg |
+| [mr_spider.webp](story/mr_spider.webp) | クモとアリと小さな鳥の図 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Metamorphosis_insectorum_Surinamensium_-_KW_1792_A_19_-_plaat18.jpg |
+| [mr_toad.webp](story/mr_toad.webp) | 背中に子どもをのせたカエル、ピパの図 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/images?query=L0035343 |
 | [ng_book.webp](story/ng_book.webp) | カイザースベルトについての冊子の表紙 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/yud69ckp |
 | [ng_crowd.webp](story/ng_crowd.webp) | スクタリの病院の版画（トーマス・パッカー） | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/mr76kgdj |
 | [ng_graves.webp](story/ng_graves.webp) | バラクラバの港の墓地の版画（ウィリアム・シンプソン） | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/ta9gke35 |
