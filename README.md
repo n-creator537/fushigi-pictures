@@ -5,6 +5,7 @@
 
 | 絵 | 何の絵 | 出どころ |
 |---|---|---|
+| [an_ame.webp](story/an_ame.webp) | 雨の橋をわたる人たちの絵 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/2009631889/ |
 | [an_ana.webp](story/an_ana.webp) | ダイヤモンド鉱山の写真 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/ytuxmvae |
 | [an_arashi.webp](story/an_arashi.webp) | 雷が建物に落ちる版画 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/hfz9n5qe |
 | [an_ari.webp](story/an_ari.webp) | アリの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/u8p9b432 |
@@ -12,9 +13,11 @@
 | [an_clay.webp](story/an_clay.webp) | くさびの形の文字がならぶ粘土の板 | Wellcome Collection（CC BY 4.0、まわりを 切り取り）https://wellcomecollection.org/works/g5amdhuc |
 | [an_finger.webp](story/an_finger.webp) | 両手の形に指紋をかきこんだ紙 | Wellcome Collection（CC BY 4.0、まわりを 切り取り）https://wellcomecollection.org/works/hhd5ttpp |
 | [an_frank.webp](story/an_frank.webp) | フランクリンの雷の実験の版画 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/2008661074/ |
+| [an_galveston.webp](story/an_galveston.webp) | 嵐のあとの町の写真 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/2014699678/ |
 | [an_genji.webp](story/an_genji.webp) | 源氏物語の場面の版画 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/2002700186/ |
 | [an_genseki.webp](story/an_genseki.webp) | 布の上のダイヤモンドの原石の写真 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/92510043/ |
 | [an_hanami.webp](story/an_hanami.webp) | 花見をしながら歌を書く人たちの版画 | Wellcome Collection（CC BY 4.0、まわりを 切り取り）https://wellcomecollection.org/works/m62dw4j3 |
+| [an_hashi.webp](story/an_hashi.webp) | 落ちていくつり橋の写真 | ウィキメディア・コモンズ（アメリカ政府の 作品）https://commons.wikimedia.org/wiki/File:Tacoma-narrows-bridge-collapse.jpg |
 | [an_hiru.webp](story/an_hiru.webp) | 首にヒルをつける医者の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/wsqwwqvt |
 | [an_hone.webp](story/an_hone.webp) | アザラシ・コウモリ・ライオンなどのほねの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/hgj7h5xp |
 | [an_ishi.webp](story/an_ishi.webp) | いろいろな宝石の原石の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/d83zwwvf |
@@ -23,6 +26,7 @@
 | [an_kamono.webp](story/an_kamono.webp) | 水べの生き物の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/qv2h9snw |
 | [an_kao.webp](story/an_kao.webp) | 4つの表情の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/dpd6527h |
 | [an_kao2.webp](story/an_kao2.webp) | 笑う人と泣く人の顔の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/dpd6527h |
+| [an_kaze.webp](story/an_kaze.webp) | 風にふかれる人たちの絵 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/2009615396/ |
 | [an_kekkan.webp](story/an_kekkan.webp) | 体じゅうの血管の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/sy662nyw |
 | [an_kirin.webp](story/an_kirin.webp) | キリンの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/erxftntk |
 | [an_kujira.webp](story/an_kujira.webp) | クジラの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/adg22vre |
@@ -36,13 +40,17 @@
 | [an_niji.webp](story/an_niji.webp) | 二重の虹の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/d8zdj7jx |
 | [an_plantation.webp](story/an_plantation.webp) | バナナ農園の写真 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/2019634821/ |
 | [an_ring.webp](story/an_ring.webp) | 木のわっかの写真 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Tree.ring.arp.jpg |
+| [an_sakana.webp](story/an_sakana.webp) | 雲から魚がふる版画 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Gravure_de_pluie_de_poissons.jpg |
 | [an_shima.webp](story/an_shima.webp) | シマウマの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/c6kaqmrq |
 | [an_shiroari.webp](story/an_shiroari.webp) | 虫の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/u8p9b432 |
+| [an_taifuu.webp](story/an_taifuu.webp) | 宇宙から見たうずまきの雲 | NASA（著作権の ない 写真）https://commons.wikimedia.org/wiki/File:Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG |
 | [an_tako.webp](story/an_tako.webp) | タコの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/shq844bv |
 | [an_tako8.webp](story/an_tako8.webp) | タコの写真 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/92513412/ |
 | [an_uchiage.webp](story/an_uchiage.webp) | 岸に打ち上げられたクジラの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/aacste2b |
 | [an_voynich.webp](story/an_voynich.webp) | ヴォイニッチ手稿の1ページ | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(66).jpg |
 | [an_wilt.webp](story/an_wilt.webp) | 病気のバナナの写真 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Banana_wilt_(1919)_(20166670479).jpg |
+| [an_yuki.webp](story/an_yuki.webp) | 雪の結晶の写真 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:SnowflakesWilsonBentley.jpg |
+| [an_yuki2.webp](story/an_yuki2.webp) | 雪の結晶1つの写真 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:SnowflakesWilsonBentley.jpg |
 | [an_zenith.webp](story/an_zenith.webp) | 気球のかごに乗る3人の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/d9a3uqne |
 | [an_zugai.webp](story/an_zugai.webp) | 番号のついた頭の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/mq5nx8ax |
 | [hk_bell.webp](story/hk_bell.webp) | ヘレン、サリバン先生、ベル博士の写真 | アメリカ議会図書館（使用の 制限は 知られて いない）https://www.loc.gov/item/00649950/ |
