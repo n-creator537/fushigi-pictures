@@ -8,9 +8,12 @@
 | [an_ame.webp](story/an_ame.webp) | 雨の橋をわたる人たちの絵 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/2009631889/ |
 | [an_ana.webp](story/an_ana.webp) | ダイヤモンド鉱山の写真 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/ytuxmvae |
 | [an_arashi.webp](story/an_arashi.webp) | 雷が建物に落ちる版画 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/hfz9n5qe |
+| [an_arch.webp](story/an_arch.webp) | 考えこむアルキメデスの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/ev4qep38 |
 | [an_ari.webp](story/an_ari.webp) | アリの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/u8p9b432 |
 | [an_banana.webp](story/an_banana.webp) | バナナの版画 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/jf75qxhp |
+| [an_cantor.webp](story/an_cantor.webp) | カントールの写真 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Georg_Cantor2.jpg |
 | [an_clay.webp](story/an_clay.webp) | くさびの形の文字がならぶ粘土の板 | Wellcome Collection（CC BY 4.0、まわりを 切り取り）https://wellcomecollection.org/works/g5amdhuc |
+| [an_en.webp](story/an_en.webp) | コンパスで球をはかる人たちの版画 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/frfsaf6h |
 | [an_finger.webp](story/an_finger.webp) | 両手の形に指紋をかきこんだ紙 | Wellcome Collection（CC BY 4.0、まわりを 切り取り）https://wellcomecollection.org/works/hhd5ttpp |
 | [an_frank.webp](story/an_frank.webp) | フランクリンの雷の実験の版画 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/2008661074/ |
 | [an_galveston.webp](story/an_galveston.webp) | 嵐のあとの町の写真 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/2014699678/ |
@@ -36,17 +39,24 @@
 | [an_mary.webp](story/an_mary.webp) | メアリー・アニングの手紙の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/cezbevj4 |
 | [an_moon.webp](story/an_moon.webp) | 昔の月の写真 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/2020633663/ |
 | [an_moon2.webp](story/an_moon2.webp) | 月の版画 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/vzwdqcpe |
+| [an_mugen.webp](story/an_mugen.webp) | 夜空のほうき星を見上げる人たちの版画 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/a6pyq9wj |
 | [an_nemuri.webp](story/an_nemuri.webp) | ねむる子どもと見守る人の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/n5zh4cjx |
 | [an_niji.webp](story/an_niji.webp) | 二重の虹の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/d8zdj7jx |
 | [an_plantation.webp](story/an_plantation.webp) | バナナ農園の写真 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/2019634821/ |
+| [an_rama.webp](story/an_rama.webp) | ラマヌジャンの写真 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan_-_OPC_-_1.jpg |
 | [an_ring.webp](story/an_ring.webp) | 木のわっかの写真 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Tree.ring.arp.jpg |
 | [an_sakana.webp](story/an_sakana.webp) | 雲から魚がふる版画 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Gravure_de_pluie_de_poissons.jpg |
+| [an_seki.webp](story/an_seki.webp) | 関孝和の絵 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Seki.jpeg |
+| [an_semi.webp](story/an_semi.webp) | セミがからをぬいで、大人になるようすの絵 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Bulletin_(1907)_(20419771902).jpg |
 | [an_shima.webp](story/an_shima.webp) | シマウマの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/c6kaqmrq |
 | [an_shiroari.webp](story/an_shiroari.webp) | 虫の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/u8p9b432 |
+| [an_suuji.webp](story/an_suuji.webp) | 数字で計算する人と、玉で計算する人の版画 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/s326qf59 |
 | [an_taifuu.webp](story/an_taifuu.webp) | 宇宙から見たうずまきの雲 | NASA（著作権の ない 写真）https://commons.wikimedia.org/wiki/File:Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG |
 | [an_tako.webp](story/an_tako.webp) | タコの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/shq844bv |
 | [an_tako8.webp](story/an_tako8.webp) | タコの写真 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/92513412/ |
+| [an_ten.webp](story/an_ten.webp) | 木の皮に書かれた古い文字 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Bakhshali_manuscript.jpg |
 | [an_uchiage.webp](story/an_uchiage.webp) | 岸に打ち上げられたクジラの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/aacste2b |
+| [an_uma.webp](story/an_uma.webp) | 馬と、計算の書かれた黒板の写真 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Osten_und_Hans.jpg |
 | [an_voynich.webp](story/an_voynich.webp) | ヴォイニッチ手稿の1ページ | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(66).jpg |
 | [an_wilt.webp](story/an_wilt.webp) | 病気のバナナの写真 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Banana_wilt_(1919)_(20166670479).jpg |
 | [an_yuki.webp](story/an_yuki.webp) | 雪の結晶の写真 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:SnowflakesWilsonBentley.jpg |
