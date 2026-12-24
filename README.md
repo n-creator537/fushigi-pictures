@@ -31,7 +31,7 @@
 | [an_hanami.webp](story/an_hanami.webp) | 花見をしながら歌を書く人たちの版画 | Wellcome Collection（CC BY 4.0、まわりを 切り取り）https://wellcomecollection.org/works/m62dw4j3 |
 | [an_hashi.webp](story/an_hashi.webp) | 落ちていくつり橋の写真 | ウィキメディア・コモンズ（アメリカ政府の 作品）https://commons.wikimedia.org/wiki/File:Tacoma-narrows-bridge-collapse.jpg |
 | [an_hiru.webp](story/an_hiru.webp) | 首にヒルをつける医者の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/wsqwwqvt |
-| [an_hone.webp](story/an_hone.webp) | スコップによりかかるほねの人の版画 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Vesalius_Fabrica_p163.jpg |
+| [an_hone.webp](story/an_hone.webp) | アザラシ・コウモリ・ライオンなどのほねの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/hgj7h5xp |
 | [an_ishi.webp](story/an_ishi.webp) | いろいろな宝石の原石の絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/d83zwwvf |
 | [an_kaba.webp](story/an_kaba.webp) | カバの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/wstpaw7w |
 | [an_kaminari.webp](story/an_kaminari.webp) | 雷の写真 | アメリカ議会図書館（100年 以上 前の 作品）https://www.loc.gov/item/2025164946/ |
@@ -77,6 +77,7 @@
 | [an_ten.webp](story/an_ten.webp) | 木の皮に書かれた古い文字 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Bakhshali_manuscript.jpg |
 | [an_uchiage.webp](story/an_uchiage.webp) | 岸に打ち上げられたクジラの絵 | Wellcome Collection（著作権の 切れた 作品）https://wellcomecollection.org/works/aacste2b |
 | [an_uma.webp](story/an_uma.webp) | 馬と、計算の書かれた黒板の写真 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Osten_und_Hans.jpg |
+| [an_vesa.webp](story/an_vesa.webp) | スコップによりかかるほねの人の版画 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Vesalius_Fabrica_p163.jpg |
 | [an_voynich.webp](story/an_voynich.webp) | ヴォイニッチ手稿の1ページ | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(66).jpg |
 | [an_watson.webp](story/an_watson.webp) | 海の人を船の人たちが助ける絵 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Watsonandtheshark-original.jpg |
 | [an_wegener.webp](story/an_wegener.webp) | ウェゲナーの写真 | ウィキメディア・コモンズ（著作権の 切れた もの）https://commons.wikimedia.org/wiki/File:Alfred_Wegener_ca.1924-30.jpg |
